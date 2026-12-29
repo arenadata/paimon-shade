@@ -25,18 +25,20 @@ under the License.
     <parent>
         <groupId>org.apache.paimon</groupId>
         <artifactId>paimon-shade</artifactId>
-        <version>0.8-SNAPSHOT</version>
+        <version>0.8.0.1-4.6.0-0-SNAPSHOT</version>
     </parent>
 
     <artifactId>paimon-shade-netty-4</artifactId>
     <name>paimon-shade-netty-4</name>
-    <version>${netty.version}-0.8-SNAPSHOT</version>
+    <version>${netty.version}-0.8.0.1-4.6.0-0-SNAPSHOT</version>
 
     <dependencies>
         <dependency>
             <groupId>io.netty</groupId>
             <artifactId>netty-all</artifactId>
             <version>${netty.version}</version>
+            <!-- The published JAR already contains these classes under the Paimon namespace. -->
+            <optional>true</optional>
         </dependency>
     </dependencies>
 
