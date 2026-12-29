@@ -31,7 +31,7 @@ under the License.
     <artifactId>paimon-shade</artifactId>
     <groupId>org.apache.paimon</groupId>
     <name>paimon-shade</name>
-    <version>0.8-SNAPSHOT</version>
+    <version>0.8.0.1-4.6.0-0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <url>https://paimon.apache.org</url>
@@ -72,8 +72,8 @@ under the License.
         <project.build.outputTimestamp>${maven.build.timestamp}</project.build.outputTimestamp>
         <shading.prefix>org.apache.paimon.shade</shading.prefix>
 
-        <guava.version>30.1.1-jre</guava.version>
-        <netty.version>4.1.100.Final</netty.version>
+        <guava.version>33.7.2-jre</guava.version>
+        <netty.version>4.1.137.Final</netty.version>
 
         <log4j.version>2.17.1</log4j.version>
         <junit5.version>5.8.1</junit5.version>
@@ -172,7 +172,7 @@ under the License.
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-shade-plugin</artifactId>
-                    <version>3.4.1</version>
+                    <version>3.6.2</version>
                     <configuration>
                         <filters combine.children="append">
                             <filter>
